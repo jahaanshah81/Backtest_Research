@@ -1,0 +1,12 @@
+,0
+train_periods,61
+test_periods,41
+train_best_variant_id,15
+train_best_sharpe,0.29829662170399834
+test_sharpe_of_train_best_variant,-0.11535582608239357
+rank_of_train_best_in_test,54
+n_variants,60
+test_best_variant_id,33
+test_best_sharpe_hindsight,0.5180132255990763
+headline_equal_weight_test_sharpe,0.4907386163848338
+train_best_beat_headline_oos,False

@@ -1,0 +1,14 @@
+,0
+best_variant_id,53.0
+best_variant_sharpe_annualized,1.1280140235817713
+best_variant_sharpe_per_period,0.3256296000823043
+dsr,0.6211895746550213
+sr0,0.2942643935776899
+n_trials,60.0
+min_track_record_length_periods,2870.231937320095
+min_track_record_length_years,239.18599477667456
+actual_periods,102.0
+actual_years,8.5
+pbo,0.42857142857142855
+pbo_n_combinations,70.0
+pbo_n_splits,8.0

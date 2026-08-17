@@ -1,0 +1,7 @@
+,0
+correct_sharpe,1.0702705739608669
+naive_sharpe,1.0945843166629654
+correct_cum_return,4.890978680065277
+naive_cum_return,5.86584684373894
+sharpe_inflation,0.024313742702098518
+cum_return_inflation,0.9748681636736638

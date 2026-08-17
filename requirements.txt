@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+statsmodels
+pyarrow
+requests
+lxml
+beautifulsoup4
+yfinance
+streamlit
+plotly
+pip-system-certs
